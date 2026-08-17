@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ADD TECHNOLOGY | Seguridad y Tecnología</title>
+
+<meta name="description"
+content="ADD TECHNOLOGY - Instalación y mantenimiento de CCTV, control de acceso, cercos eléctricos, alarmas, sistemas contra incendios, domótica, redes, electricidad y láminas de seguridad.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',Arial,sans-serif;
+    background:#f5f7fa;
+    color:#122033;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+header{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+
+    z-index:1000;
+
+    background:rgba(3,16,29,.97);
+
+    box-shadow:
+    0 4px 20px rgba(0,0,0,.25);
+}
+
+.navbar{
+
+    height:78px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+
+/* LOGO */
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    color:white;
+
+    font-size:27px;
+    font-weight:800;
+}
+
+.logo-icon{
+
+    width:48px;
+    height:48px;
+
+    border:2px solid #0789f5;
+
+    border-radius:12px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#0789f5;
+
+    font-size:25px;
+}
+
+.logo-text span{
+    color:#0789f5;
+}
+
+.logo-text small{
+
+    display:block;
+
+    font-size:9px;
+
+    letter-spacing:3px;
+
+    color:#0789f5;
+}
+
+
+/* MENU */
+
+nav{
+
+    display:flex;
+
+    gap:30px;
+}
+
+nav a{
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#0789f5;
+}
+
+
+/* BOTONES */
+
+.btn{
+
+    display:inline-block;
+
+    background:linear-gradient(
+        135deg,
+        #007bea,
+        #13a0ff
+    );
+
+    color:white;
+
+    padding:14px 24px;
+
+    border-radius:7px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+    border:none;
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 8px 25px rgba(0,130,255,.35);
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+    min-height:730px;
+
+    padding-top:78px;
+
+    display:flex;
+
+    align-items:center;
+
+    background:
+
+    linear-gradient(
+        90deg,
+        rgba(2,15,28,.98) 0%,
+        rgba(3,28,48,.90) 45%,
+        rgba(3,28,48,.35) 100%
+    ),
+
+    url("https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=2000&q=90");
+
+    background-size:cover;
+
+    background-position:center;
+}
+
+.hero-content{
+
+    color:white;
+
+    max-width:680px;
+}
+
+.hero-label{
+
+    color:#159cff;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+}
+
+.hero h1{
+
+    font-size:clamp(
+        42px,
+        6vw,
+        70px
+    );
+
+    line-height:1.04;
+
+    margin:20px 0;
+}
+
+.hero h1 span{
+
+    color:#1298ff;
+}
+
+.hero p{
+
+    color:#d8e4ed;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+    max-width:620px;
+
+    margin-bottom:30px;
+}
+
+.hero-features{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    margin-top:40px;
+}
+
+.hero-feature{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+
+/* =====================================================
+   SECCIONES
+===================================================== */
+
+section{
+    padding:90px 0;
+}
+
+.section-header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.section-header span{
+
+    color:#0789f5;
+
+    font-size:14px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+}
+
+.section-header h2{
+
+    font-size:40px;
+
+    margin:10px 0;
+
+    color:#102239;
+}
+
+.section-header p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:#687789;
+
+    line-height:1.7;
+}
+
+
+/* =====================================================
+   SERVICIOS
+===================================================== */
+
+.services{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:22px;
+}
+
+.service{
+
+    background:white;
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    border:1px solid #e8edf2;
+}
+
+.service:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 18px 40px rgba(0,0,0,.14);
+}
+
+
+/* IMAGEN DEL SERVICIO */
+
+.service-image{
+
+    height:190px;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.service-image img{
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s;
+}
+
+.service:hover
+.service-image img{
+
+    transform:scale(1.08);
+}
+
+
+/* ICONO */
+
+.service-icon{
+
+    position:absolute;
+
+    bottom:-20px;
+    left:20px;
+
+    width:45px;
+    height:45px;
+
+    border-radius:50%;
+
+    background:#0789f5;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:21px;
+
+    border:4px solid white;
+}
+
+
+/* CONTENIDO */
+
+.service-content{
+
+    padding:30px 20px 22px;
+}
+
+.service-content h3{
+
+    font-size:18px;
+
+    margin-bottom:9px;
+
+    color:#142438;
+}
+
+.service-content p{
+
+    color:#687789;
+
+    font-size:13px;
+
+    line-height:1.65;
+}
+
+
+/* =====================================================
+   NOSOTROS
+===================================================== */
+
+.about{
+
+    background:white;
+}
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+}
+
+.about-label{
+
+    color:#0789f5;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    font-size:14px;
+}
+
+.about h2{
+
+    font-size:43px;
+
+    line-height:1.15;
+
+    margin:15px 0 20px;
+}
+
+.about-text{
+
+    color:#687789;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+}
+
+
+/* BENEFICIOS */
+
+.benefits{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:15px;
+
+    margin-top:30px;
+}
+
+.benefit{
+
+    padding:18px;
+
+    border:
+    1px solid #e4eaf0;
+
+    border-radius:10px;
+}
+
+.benefit strong{
+
+    display:block;
+
+    margin-bottom:5px;
+}
+
+.benefit p{
+
+    font-size:13px;
+
+    color:#687789;
+}
+
+
+/* CAJA */
+
+.about-card{
+
+    min-height:440px;
+
+    border-radius:20px;
+
+    padding:45px;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    background:
+
+    linear-gradient(
+        rgba(2,20,36,.85),
+        rgba(2,20,36,.90)
+    ),
+
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85");
+
+    background-size:cover;
+
+    background-position:center;
+}
+
+.about-card h3{
+
+    font-size:32px;
+
+    margin-bottom:20px;
+}
+
+.about-card p{
+
+    color:#d2dee8;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+}
+
+
+/* =====================================================
+   PROYECTOS
+===================================================== */
+
+.projects{
+
+    background:#071a2b;
+
+    color:white;
+}
+
+.projects .section-header h2{
+    color:white;
+}
+
+.projects .section-header p{
+    color:#b7c7d5;
+}
+
+.project-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:18px;
+}
+
+.project{
+
+    height:270px;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.project img{
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s;
+}
+
+.project:hover img{
+
+    transform:scale(1.08);
+}
+
+.project-overlay{
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    right:0;
+
+    padding:25px 18px;
+
+    background:
+    linear-gradient(
+        transparent,
+        rgba(0,0,0,.9)
+    );
+}
+
+.project-overlay h3{
+
+    font-size:17px;
+
+    margin-top:25px;
+}
+
+
+/* =====================================================
+   CONTACTO
+===================================================== */
+
+.contact{
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #03111f,
+        #0a3556
+    );
+
+    color:white;
+}
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    1.2fr .8fr;
+
+    gap:60px;
+
+    align-items:center;
+}
+
+.contact h2{
+
+    font-size:45px;
+
+    margin:15px 0;
+}
+
+.contact p{
+
+    color:#c9d8e4;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+}
+
+.contact-card{
+
+    padding:30px;
+
+    border-radius:16px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:
+    1px solid rgba(255,255,255,.12);
+}
+
+.contact-item{
+
+    padding:16px 0;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.12);
+}
+
+.contact-item:last-child{
+    border-bottom:none;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    background:#020c15;
+
+    color:white;
+
+    padding:35px 0;
+}
+
+.footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.footer-logo{
+
+    font-size:22px;
+
+    font-weight:800;
+}
+
+.footer-logo span{
+    color:#0789f5;
+}
+
+.footer p{
+
+    color:#7f92a4;
+
+    font-size:13px;
+}
+
+
+/* =====================================================
+   WHATSAPP
+===================================================== */
+
+.whatsapp{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    background:#25d366;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:31px;
+
+    z-index:999;
+
+    box-shadow:
+    0 7px 25px rgba(0,0,0,.3);
+
+    transition:.3s;
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.1);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:1000px){
+
+    .services{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .project-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    nav{
+        display:none;
+    }
+
+}
+
+@media(max-width:700px){
+
+    .services{
+
+        grid-template-columns:1fr;
+    }
+
+    .about-grid,
+    .contact-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .project-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .benefits{
+
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+
+        min-height:680px;
+    }
+
+    .hero h1{
+
+        font-size:40px;
+    }
+
+    .section-header h2{
+
+        font-size:31px;
+    }
+
+    .contact h2{
+
+        font-size:35px;
+    }
+
+    .footer{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header>
+
+<div class="container navbar">
+
+
+<div class="logo">
+
+<div class="logo-icon">
+🛡️
+</div>
+
+<div class="logo-text">
+
+ADD <span>TECHNOLOGY</span>
+
+<small>
+SEGURIDAD • TECNOLOGÍA • CONFIANZA
+</small>
+
+</div>
+
+</div>
+
+
+<nav>
+
+<a href="#inicio">
+INICIO
+</a>
+
+<a href="#nosotros">
+NOSOTROS
+</a>
+
+<a href="#servicios">
+SERVICIOS
+</a>
+
+<a href="#proyectos">
+PROYECTOS
+</a>
+
+<a href="#contacto">
+CONTACTO
+</a>
+
+</nav>
+
+
+<a
+class="btn"
+href="https://wa.me/593968485023?text=Hola%20ADD%20TECHNOLOGY,%20deseo%20solicitar%20una%20cotizaci%C3%B3n."
+target="_blank">
+
+📱 096 848 5023
+
+</a>
+
+
+</div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+class="hero"
+id="inicio">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="hero-label">
+
+SOLUCIONES INTELIGENTES
+
+</div>
+
+
+<h1>
+
+PARA PROTEGER
+
+<span>
+LO QUE MÁS IMPORTA
+</span>
+
+</h1>
+
+
+<p>
+
+En <strong>ADD TECHNOLOGY</strong> ofrecemos
+soluciones integrales en seguridad electrónica,
+control de accesos, redes, electricidad y
+automatización con tecnología y profesionalismo.
+
+</p>
+
+
+<a
+class="btn"
+href="https://wa.me/593968485023?text=Hola%20ADD%20TECHNOLOGY,%20deseo%20una%20cotizaci%C3%B3n."
+target="_blank">
+
+SOLICITAR COTIZACIÓN →
+
+</a>
+
+
+<div class="hero-features">
+
+<div class="hero-feature">
+🛡️ Seguridad integral
+</div>
+
+<div class="hero-feature">
+⚙️ Instalación profesional
+</div>
+
+<div class="hero-feature">
+🔧 Soporte técnico
+</div>
+
+<div class="hero-feature">
+✓ Soluciones a medida
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SERVICIOS
+===================================================== -->
+
+<section id="servicios">
+
+<div class="container">
+
+
+<div class="section-header">
+
+<span>
+NUESTROS SERVICIOS
+</span>
+
+<h2>
+Soluciones completas en seguridad y tecnología
+</h2>
+
+<p>
+Ofrecemos instalación, configuración y mantenimiento
+para hogares, comercios, empresas y urbanizaciones.
+</p>
+
+</div>
+
+
+<div class="services">
+
+
+<!-- CCTV -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=85"
+alt="Instalación de cámaras CCTV">
+
+<div class="service-icon">
+📹
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Instalación de CCTV
+</h3>
+
+<p>
+Instalación de cámaras IP, cámaras
+analógicas, grabadores y sistemas
+de monitoreo remoto.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- MANTENIMIENTO -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=85"
+alt="Mantenimiento técnico">
+
+<div class="service-icon">
+🔧
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Mantenimiento
+</h3>
+
+<p>
+Mantenimiento preventivo y correctivo
+para garantizar el funcionamiento
+de tus sistemas.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CONTROL PEATONAL -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85"
+alt="Control de acceso peatonal">
+
+<div class="service-icon">
+🚪
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Control de Acceso Peatonal
+</h3>
+
+<p>
+Lectores biométricos, tarjetas,
+tags y sistemas para controlar
+el ingreso del personal.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CONTROL VEHICULAR -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=900&q=85"
+alt="Control de acceso vehicular">
+
+<div class="service-icon">
+🚗
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Control de Acceso Vehicular
+</h3>
+
+<p>
+Barreras vehiculares, lectores,
+automatización y sistemas para
+controlar el ingreso.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CERCO -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=85"
+alt="Cerco eléctrico">
+
+<div class="service-icon">
+⚡
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Cercos Eléctricos
+</h3>
+
+<p>
+Instalación de sistemas de
+protección perimetral para
+propiedades.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- INCENDIO -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1580137189272-c9379f8864fd?auto=format&fit=crop&w=900&q=85"
+alt="Sistema contra incendios">
+
+<div class="service-icon">
+🔥
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Sistemas de Incendio
+</h3>
+
+<p>
+Detectores, centrales y dispositivos
+para detección y alarma contra
+incendios.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- ALARMAS -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=900&q=85"
+alt="Sistema de alarma">
+
+<div class="service-icon">
+🚨
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Alarmas
+</h3>
+
+<p>
+Sistemas de alarma y sensores para
+proteger hogares, negocios y empresas.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- DOMOTICA -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=900&q=85"
+alt="Domótica">
+
+<div class="service-icon">
+🏠
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Domótica
+</h3>
+
+<p>
+Automatización y control inteligente
+de iluminación, accesos y dispositivos.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- LAMINAS -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+alt="Láminas de seguridad">
+
+<div class="service-icon">
+🛡️
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Láminas de Seguridad
+</h3>
+
+<p>
+Instalación de películas de seguridad
+para vidrios, privacidad y protección.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- DATOS -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85"
+alt="Puntos de datos">
+
+<div class="service-icon">
+🌐
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Puntos de Datos
+</h3>
+
+<p>
+Cableado estructurado, puntos de red
+y soluciones de conectividad.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- ELECTRICOS -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=85"
+alt="Puntos eléctricos">
+
+<div class="service-icon">
+🔌
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Puntos Eléctricos
+</h3>
+
+<p>
+Instalación de tomacorrientes,
+interruptores y puntos eléctricos.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- TABLEROS -->
+
+<div class="service">
+
+<div class="service-image">
+
+<img
+src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=900&q=85"
+alt="Tablero eléctrico">
+
+<div class="service-icon">
+⚙️
+</div>
+
+</div>
+
+<div class="service-content">
+
+<h3>
+Tableros Eléctricos
+</h3>
+
+<p>
+Diseño, instalación y organización
+de tableros eléctricos.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     NOSOTROS
+===================================================== -->
+
+<section
+class="about"
+id="nosotros">
+
+<div class="container about-grid">
+
+
+<div>
+
+<div class="about-label">
+
+SOBRE ADD TECHNOLOGY
+
+</div>
+
+
+<h2>
+
+Tecnología para proteger,
+conectar y automatizar.
+
+</h2>
+
+
+<p class="about-text">
+
+En <strong>ADD TECHNOLOGY</strong> brindamos
+soluciones integrales en seguridad electrónica,
+redes, electricidad y automatización.
+
+</p>
+
+
+<p class="about-text">
+
+Trabajamos con soluciones adaptadas a las
+necesidades de cada cliente, buscando
+instalaciones confiables, ordenadas y
+profesionales.
+
+</p>
+
+
+<div class="benefits">
+
+
+<div class="benefit">
+
+<strong>
+🛡️ Seguridad
+</strong>
+
+<p>
+Soluciones diseñadas para proteger.
+</p>
+
+</div>
+
+
+<div class="benefit">
+
+<strong>
+⚙️ Instalación
+</strong>
+
+<p>
+Trabajo técnico y profesional.
+</p>
+
+</div>
+
+
+<div class="benefit">
+
+<strong>
+🤝 Compromiso
+</strong>
+
+<p>
+Atención personalizada.
+</p>
+
+</div>
+
+
+<div class="benefit">
+
+<strong>
+🔧 Soporte
+</strong>
+
+<p>
+Mantenimiento y asistencia.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<div class="about-card">
+
+<h3>
+
+PROTEGEMOS TU MUNDO
+CON TECNOLOGÍA
+
+</h3>
+
+<p>
+
+¿Necesitas cámaras, controles de acceso,
+alarmas, cercos eléctricos, redes,
+electricidad o domótica?
+
+</p>
+
+<p>
+
+Cuéntanos tu proyecto y te ayudaremos
+a encontrar una solución adecuada.
+
+</p>
+
+<a
+class="btn"
+href="https://wa.me/593968485023?text=Hola%20ADD%20TECHNOLOGY,%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios."
+target="_blank">
+
+SOLICITAR COTIZACIÓN →
+
+</a>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROYECTOS
+===================================================== -->
+
+<section
+class="projects"
+id="proyectos">
+
+<div class="container">
+
+
+<div class="section-header">
+
+<span>
+NUESTROS PROYECTOS
+</span>
+
+<h2>
+Trabajos y soluciones a medida
+</h2>
+
+<p>
+Desarrollamos proyectos para hogares,
+empresas, comercios y urbanizaciones.
+</p>
+
+</div>
+
+
+<div class="project-grid">
+
+
+<div class="project">
+
+<img
+src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+alt="Proyecto residencial">
+
+<div class="project-overlay">
+
+<h3>
+Seguridad Residencial
+</h3>
+
+</div>
+
+</div>
+
+
+
+<div class="project">
+
+<img
+src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85"
+alt="Proyecto de redes">
+
+<div class="project-overlay">
+
+<h3>
+Redes y Cableado
+</h3>
+
+</div>
+
+</div>
+
+
+
+<div class="project">
+
+<img
+src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85"
+alt="Proyecto empresarial">
+
+<div class="project-overlay">
+
+<h3>
+Proyectos Empresariales
+</h3>
+
+</div>
+
+</div>
+
+
+
+<div class="project">
+
+<img
+src="https://images.unsplash.com/photo-1580137189272-c9379f8864fd?auto=format&fit=crop&w=1000&q=85"
+alt="Sistema contra incendios">
+
+<div class="project-overlay">
+
+<h3>
+Sistemas de Incendio
+</h3>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACTO
+===================================================== -->
+
+<section
+class="contact"
+id="contacto">
+
+<div class="container contact-grid">
+
+
+<div>
+
+<div class="hero-label">
+
+CONTACTO
+
+</div>
+
+
+<h2>
+HABLEMOS DE TU PROYECTO
+</h2>
+
+
+<p>
+
+Solicita información o una cotización
+para tu instalación, mantenimiento
+o proyecto tecnológico.
+
+</p>
+
+
+<a
+class="btn"
+href="https://wa.me/593968485023?text=Hola%20ADD%20TECHNOLOGY,%20deseo%20una%20cotizaci%C3%B3n."
+target="_blank">
+
+📱 COTIZAR POR WHATSAPP
+
+</a>
+
+</div>
+
+
+<div class="contact-card">
+
+
+<div class="contact-item">
+
+📱
+
+<strong>
+096 848 5023
+</strong>
+
+</div>
+
+
+<div class="contact-item">
+
+📍
+
+<strong>
+Trabajos dentro y fuera de la ciudad
+</strong>
+
+</div>
+
+
+<div class="contact-item">
+
+🔧
+
+<strong>
+Instalación y mantenimiento
+</strong>
+
+</div>
+
+
+<div class="contact-item">
+
+📹
+
+<strong>
+Seguridad electrónica y tecnología
+</strong>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="container footer">
+
+
+<div>
+
+<div class="footer-logo">
+
+ADD <span>TECHNOLOGY</span>
+
+</div>
+
+<p>
+Seguridad • Tecnología • Confianza
+</p>
+
+</div>
+
+
+<p>
+
+© 2026 ADD TECHNOLOGY.
+Todos los derechos reservados.
+
+</p>
+
+
+</div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     WHATSAPP FLOTANTE
+===================================================== -->
+
+<a
+class="whatsapp"
+href="https://wa.me/593968485023?text=Hola%20ADD%20TECHNOLOGY,%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios."
+target="_blank">
+
+☎
+
+</a>
+
+
+</body>
+
+</html>
